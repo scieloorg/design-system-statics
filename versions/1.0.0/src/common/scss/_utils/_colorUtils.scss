@@ -1,3 +1,10 @@
+// Bootstrap's danger utility must follow the active theme too.
+.text-danger {
+    @include __on-theme--dark {
+        color: $__negative--dark !important;
+    }
+}
+
 .#{$__classPrefix}__text-color {
     &--light {
         color: $__text--light !important;
