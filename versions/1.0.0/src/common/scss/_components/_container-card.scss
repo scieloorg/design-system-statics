@@ -20,6 +20,30 @@
       padding-bottom: 4rem;
     }
 
+    // Keep the full-card keyboard indicator inside Slick's clipping area.
+    &:has(> a.stretched-link:focus-visible) {
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border: 3px solid $__interaction--light;
+        border-radius: inherit;
+        box-shadow: inset 0 0 0 2px $__bg--light;
+        z-index: 2;
+        pointer-events: none;
+
+        @include __on-theme--dark {
+          border-color: $__interaction--dark;
+          box-shadow: inset 0 0 0 2px $__bg--dark;
+        }
+      }
+
+      > a.stretched-link:focus-visible {
+        outline: none;
+        box-shadow: none;
+      }
+    }
+
     @include __on-theme--dark {
         border: $border-width solid $__border--dark; 
         background-color: $__bg--dark;
