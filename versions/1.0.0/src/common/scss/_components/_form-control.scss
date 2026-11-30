@@ -155,12 +155,12 @@
       height: if(unit($input-line-height) == "", $input-line-height * 1em, $input-line-height);
     }
   
-    // Placeholder
-    &::placeholder {
-      color: $input-placeholder-color;
+    // Keep Typeahead from reducing placeholder contrast when its CSS loads later.
+    &::placeholder,
+    .typeahead__container &::placeholder {
+      color: $__text__subtle--light;
       // Override Firefox's unusual default opacity; see https://github.com/twbs/bootstrap/pull/11526.
       opacity: 1;
-      //color: $__text__subtle--light;
 
         
         @include __on-theme--dark {
