@@ -502,6 +502,16 @@ $slick-opacity-not-active: 0.25 !default;
         }
     }
     
+    // Keep keyboard focus visible, including on focusable unavailable arrows.
+    &:focus-visible {
+        outline: 3px solid $__interaction--light;
+        outline-offset: 2px;
+
+        @include __on-theme--dark {
+            outline-color: $__interaction--dark;
+        }
+    }
+
     &.slick-disabled:before {
         opacity: $slick-opacity-not-active;
     }
