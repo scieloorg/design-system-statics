@@ -163,6 +163,7 @@ Logo SciELO
     &-caption{
         position: relative;
         width: __remcalc(270px);
+        max-width: 100%;
         height: __remcalc(100px);
         background-image: url(../img/logo-scielo-no-label.svg);
 	    background-repeat: no-repeat;
@@ -178,7 +179,9 @@ Logo SciELO
 
         @include media-breakpoint-up(sm) {
             width: __remcalc(350px);
-            height: __remcalc(182px);
+            height: auto;
+            min-height: __remcalc(182px);
+            padding-top: __remcalc(150px);
             background-size: 150px auto;
             background-position-x: calc(50% - 55px);
             //outline: 1px solid red;
@@ -194,13 +197,13 @@ Logo SciELO
 
         &:after{
             content: "Scientific Electronic Library Online";
-            position: absolute;
-            top: __remcalc(70px);
+            position: relative;
             display: block;
             font-size: 1.2rem;
             font-family: $__font__family--brand;
             color: $__text--light;
-            white-space: nowrap;
+            white-space: normal;
+            overflow-wrap: anywhere;
             width: 100%;
             text-align: center;
 
@@ -209,7 +212,6 @@ Logo SciELO
             }
 
             @include media-breakpoint-up(sm) {
-                top: __remcalc(150px);
                 font-size: __remcalc(24px);
             }
 
@@ -260,6 +262,8 @@ Logo SciELO
                 top: 80px;
                 left: __remcalc(150px);
                 line-height: normal;
+                max-width: calc(100% - #{__remcalc(150px)});
+                overflow-wrap: anywhere;
             }
 
             &.medium-text{

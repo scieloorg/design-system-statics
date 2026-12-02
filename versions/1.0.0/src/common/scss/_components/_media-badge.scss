@@ -65,9 +65,9 @@
         $text--dark: $__menu--dark;
     }
     @else if $theme == info {
-        $bg--light: $__info--light;
+        $bg--light: #1d8193;
         $text--light: $__menu--light;
-        $bg--dark: $__info--dark;
+        $bg--dark: #1a7685;
         $text--dark: $__menu--dark;
     }
     @else if $theme == alert {

@@ -1,3 +1,9 @@
+.invalid-feedback {
+    @include __on-theme--dark {
+        color: $__negative--dark;
+    }
+}
+
 @mixin __form-control__label--reduced {
     @include __text__body--micro;
     top: __remcalc(2);
@@ -155,12 +161,12 @@
       height: if(unit($input-line-height) == "", $input-line-height * 1em, $input-line-height);
     }
   
-    // Placeholder
-    &::placeholder {
-      color: $input-placeholder-color;
+    // Keep Typeahead from reducing placeholder contrast when its CSS loads later.
+    &::placeholder,
+    .typeahead__container &::placeholder {
+      color: $__text__subtle--light;
       // Override Firefox's unusual default opacity; see https://github.com/twbs/bootstrap/pull/11526.
       opacity: 1;
-      //color: $__text__subtle--light;
 
         
         @include __on-theme--dark {
@@ -575,4 +581,43 @@ $form-select-indicator--disabled--dark: url("data:image/svg+xml,<svg xmlns='http
     padding-left: $form-select-padding-x-lg;
     @include font-size($form-select-font-size-lg);
   }
-  
+
+// Preserve invalid-state borders and icons against the dark field background.
+$__invalid-icon--dark: str-replace($form-feedback-icon-invalid, "#{$form-feedback-icon-invalid-color}", "#{$__negative--dark}");
+
+.form-control,
+.form-select {
+    &.is-invalid,
+    .was-validated &:invalid {
+        @include __on-theme--dark {
+            border-color: $__negative--dark;
+
+            &:focus {
+                border-color: $__negative--dark;
+            }
+        }
+    }
+}
+
+@if $enable-validation-icons {
+    .form-control {
+        &.is-invalid,
+        .was-validated &:invalid {
+            @include __on-theme--dark {
+                background-image: escape-svg($__invalid-icon--dark);
+            }
+        }
+    }
+
+    .form-select {
+        &.is-invalid,
+        .was-validated &:invalid {
+            @include __on-theme--dark {
+                background-image: escape-svg($form-select-indicator--dark), escape-svg($__invalid-icon--dark);
+                padding-right: $form-select-feedback-icon-padding-end;
+                background-position: $form-select-bg-position, $form-select-feedback-icon-position;
+                background-size: $form-select-bg-size, $form-select-feedback-icon-size;
+            }
+        }
+    }
+}

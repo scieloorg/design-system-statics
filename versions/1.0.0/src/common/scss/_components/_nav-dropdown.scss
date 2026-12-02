@@ -28,7 +28,7 @@
         white-space: normal;
         color: $__text--light;
 
-        &:hover{
+        &:hover, &:focus {
             color: $__text--light;
             background: $__hover__secondary--light;
         }
@@ -37,9 +37,14 @@
             white-space: normal;
             color: $__text--dark;
 
-            &:hover{
+            &:hover, &:focus {
                 color: $__text--dark;
                 background: $__hover__secondary--dark;
+            }
+
+            &.active, &:active {
+                color: $__bg--dark;
+                background: $__interaction--dark;
             }
         }
 

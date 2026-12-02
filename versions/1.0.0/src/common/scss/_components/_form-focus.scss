@@ -1,0 +1,36 @@
+// A solid keyboard indicator remains distinct from validation and selection.
+.form-control:focus-visible,
+.form-select:focus-visible,
+.form-check-input:focus-visible,
+.form-range:focus-visible,
+.btn:focus-visible,
+.btn-close:focus-visible,
+.close-button:focus-visible,
+.accordion-button:focus-visible,
+.page-link:focus-visible,
+.nav-link:focus-visible,
+.dropdown-item:focus-visible,
+.list-group-item-action:focus-visible,
+.noUi-handle:focus-visible,
+summary:focus-visible {
+    outline: 3px solid $__interaction--light;
+    outline-offset: 2px;
+    // Existing transition: all rules must not fade in the keyboard indicator.
+    transition-property: color, background-color, border-color, box-shadow, transform, opacity !important;
+
+    @include __on-theme--dark {
+        outline-color: $__interaction--dark;
+    }
+}
+
+// The toolbar can overlay either theme: separate a white ring from its backdrop.
+#accessibilityBar button:focus-visible {
+    outline: 3px solid $white;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 7px $__bg--dark !important;
+}
+
+// Keep the full indicator inside an accordion's rounded, clipped container.
+.accordion-button:focus-visible {
+    outline-offset: -3px;
+}

@@ -128,7 +128,7 @@ var scielo__articleStandAlone = {
 			var authorsQTDToShowInsideBracktes = qtdAutores - 2;
 
 			//var linkToggleOn = $('<a data-toggle="tooltip" data-placement="top" title="+'+authorsQTDToShowInsideBracktes+'"></a>');
-			var linkToggleOn = $('<a class="btn btn-sm btn-primary scielo__btn-with-icon--only" data-bs-toggle="tooltip" data-bs-placement="top" title="+'+authorsQTDToShowInsideBracktes+'"><span class="material-icons-outlined">more_horiz</span></a>');
+			var linkToggleOn = $('<a class="btn btn-sm btn-primary scielo__btn-with-icon--only" data-bs-toggle="tooltip" data-bs-placement="top" title="+'+authorsQTDToShowInsideBracktes+'"><span class="material-icons-outlined scielo-icon-more-horiz" aria-hidden="true"></span></a>');
 
 			//linkToggleOn.text("[...]");
 			//style
@@ -139,7 +139,7 @@ var scielo__articleStandAlone = {
 			//linkToggleOn.css({ margin : "0 auto" });
 
 			var boxToggleOff = $('<div></div>');
-			var linkToggleOff = $('<button type="button" class="btn btn-secondary scielo__btn-with-icon--only"><i class="material-icons-outlined">close</i></button>');
+			var linkToggleOff = $('<button type="button" class="btn btn-secondary scielo__btn-with-icon--only" aria-label="Fechar"><i class="material-icons-outlined scielo-icon-close" aria-hidden="true"></i></button>');
 
 			linkToggleOff.addClass("btn-fechar");
 			linkToggleOff.addClass("btn-sm");
