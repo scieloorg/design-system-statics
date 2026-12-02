@@ -13,52 +13,38 @@
 
 					<div class="scielo__floatingMenuCtt">
 						<a class="scielo__floatingMenuItem fm-button-child item-goto d-none d-sm-inline-block" data-bs-toggle="tooltip" title="{% trans %}Ir para o topo{% endtrans %}" href="#top">
-							<span class="material-icons-outlined">
-								vertical_align_top
-							</span>
+							<span class="material-icons-outlined scielo-icon-go-top" aria-hidden="true"></span>
 						</a>
 						<a href="javascript:;" class="scielo__floatingMenuItem fm-button-child item-download d-none d-sm-inline-block" data-bs-toggle="tooltip" title="{% trans %}PDFs{% endtrans %}" data-toggle="modal" data-target="#ModalDownloads">
-							<span class="material-icons-outlined">
-								file_download
-							</span>
+							<span class="material-icons-outlined scielo-icon-file-download" aria-hidden="true"></span>
 						</a>
 						<a href="javascript:;" data-toggle="modal" data-target="#metric_modal_id" class="scielo__floatingMenuItem fm-button-child item-metrics d-none d-sm-inline-block" data-bs-toggle="tooltip" title="{% trans %}Métricas{% endtrans %}" target="_blank">
-							<span class="material-icons-outlined">
-								show_chart
-							</span>
+							<span class="material-icons-outlined scielo-icon-show-chart" aria-hidden="true"></span>
 						</a>
 						<ul class="scielo__floatingMenu fm-slidein" data-fm-toogle="hover">
 							<li class="fm-wrap">
-								<a href="javascript:;" class="fm-button-main"><span class="material-icons-outlined material-icons-outlined-menu-default">more_horiz</span><span class="material-icons-outlined material-icons-outlined-menu-close">close</span></a>
+								<a href="javascript:;" class="fm-button-main" aria-label="Abrir menu de ações"><span class="material-icons-outlined material-icons-outlined-menu-default scielo-icon-more-horiz" aria-hidden="true"></span><span class="material-icons-outlined material-icons-outlined-menu-close scielo-icon-close" aria-hidden="true"></span></a>
 								
 								<!-- exibe em tudo menos mobile-->
 								<ul class="fm-list d-none d-sm-block">
 									<li>
 										<a class="fm-button-child" data-bs-toggle="tooltip" title="Figuras e tabelas" data-mobile-tooltip="Figuras e tabelas" data-toggle="modal" data-target="#ModalTablesFigures">
-											<span class="material-icons-outlined">
-												image
-											</span>
+											<span class="material-icons-outlined scielo-icon-image" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
 										<a class="fm-button-child" data-bs-toggle="tooltip" title="Versões e traduções" data-mobile-tooltip="Versões e traduções" data-toggle="modal" data-target="#ModalVersionsTranslations">
-											<span class="material-icons-outlined">
-												translate
-											</span>
+											<span class="material-icons-outlined scielo-icon-translate" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
 										<a class="fm-button-child" data-bs-toggle="tooltip" title="Como citar este artigo" data-mobile-tooltip="Como citar este artigo" data-toggle="modal" data-target="#ModalArticles">
-											<span class="material-icons-outlined">
-												link
-											</span>
+											<span class="material-icons-outlined scielo-icon-link" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
 										<a class="fm-button-child" data-bs-toggle="tooltip" title="Artigos relacionados" data-mobile-tooltip="Artigos relacionados" data-toggle="modal" data-target="#ModalRelatedArticles">
-											<span class="material-icons-outlined">
-												article
-											</span>
+											<span class="material-icons-outlined scielo-icon-article" aria-hidden="true"></span>
 										</a>
 									</li>
 								</ul>
@@ -67,52 +53,38 @@
 								<!-- exibe apenas no mobile-->
 								<ul class="fm-list d-block d-sm-none">
 									<li class="">
-										<a class="fm-button-child item-goto" data-mobile-tooltip="Ir para o topo" href="#top">
-											<span class="material-icons-outlined">
-												vertical_align_top
-											</span>
+										<a class="fm-button-child item-goto" data-mobile-tooltip="Ir para o topo" href="#top" aria-label="Ir para o topo">
+											<span class="material-icons-outlined scielo-icon-go-top" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="d-block d-sm-none">
-										<a href="javascript:;" class="fm-button-child item-download" data-mobile-tooltip="PDFs" data-toggle="modal" data-target="#ModalDownloads">
-											<span class="material-icons-outlined">
-												file_download
-											</span>
+										<a href="javascript:;" class="fm-button-child item-download" data-mobile-tooltip="PDFs" data-toggle="modal" data-target="#ModalDownloads" aria-label="PDFs">
+											<span class="material-icons-outlined scielo-icon-file-download" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="d-block d-sm-none">
-										<a href="javascript:;" data-toggle="modal" data-target="#metric_modal_id" class="fm-button-child item-metrics" data-mobile-tooltip="Métricas">
-											<span class="material-icons-outlined">
-												show_chart
-											</span>
+										<a href="javascript:;" data-toggle="modal" data-target="#metric_modal_id" class="fm-button-child item-metrics" data-mobile-tooltip="Métricas" aria-label="Métricas">
+											<span class="material-icons-outlined scielo-icon-show-chart" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
-										<a class="fm-button-child" data-mobile-tooltip="Figuras e tabelas" data-toggle="modal" data-target="#ModalTablesFigures">
-											<span class="material-icons-outlined">
-												image
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Figuras e tabelas" data-toggle="modal" data-target="#ModalTablesFigures" aria-label="Figuras e tabelas">
+											<span class="material-icons-outlined scielo-icon-image" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
-										<a class="fm-button-child" data-mobile-tooltip="Versões e traduções" data-toggle="modal" data-target="#ModalVersionsTranslations">
-											<span class="material-icons-outlined">
-												translate
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Versões e traduções" data-toggle="modal" data-target="#ModalVersionsTranslations" aria-label="Versões e traduções">
+											<span class="material-icons-outlined scielo-icon-translate" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
-										<a class="fm-button-child" data-mobile-tooltip="Como citar este artigo" data-toggle="modal" data-target="#ModalArticles">
-											<span class="material-icons-outlined">
-												link
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Como citar este artigo" data-toggle="modal" data-target="#ModalArticles" aria-label="Como citar este artigo">
+											<span class="material-icons-outlined scielo-icon-link" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
-										<a class="fm-button-child" data-mobile-tooltip="Artigos relacionados" data-toggle="modal" data-target="#ModalRelatedArticles">
-											<span class="material-icons-outlined">
-												article
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Artigos relacionados" data-toggle="modal" data-target="#ModalRelatedArticles" aria-label="Artigos relacionados">
+											<span class="material-icons-outlined scielo-icon-article" aria-hidden="true"></span>
 										</a>
 									</li>
 								</ul>

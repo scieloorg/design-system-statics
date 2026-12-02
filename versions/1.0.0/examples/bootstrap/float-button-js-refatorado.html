@@ -1,11 +1,13 @@
 <!doctype html>
 <html lang="pt-br" class="example">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-		<link href="../../dist/css/bootstrap.css" rel="stylesheet">
-		<link href="../../examples/examples.css" rel="stylesheet">
-	</head>
+
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <link href="../../dist/css/bootstrap.css" rel="stylesheet">
+        <link href="../../examples/examples.css" rel="stylesheet">
+    </head>
 	<body>
 		<div class="container" data-breakpoint="Float Button - Article SciELO 33">
 			<div class="row">
@@ -13,109 +15,81 @@
 
 					<div class="scielo__floatingMenuCttJs3">
 						<a class="scielo__floatingMenuItem fm-button-child item-goto d-none d-xl-inline-block" data-bs-toggle="tooltip" title="Ir para o topo" href="#top" tabindex="0">
-							<span class="material-icons-outlined">
-								vertical_align_top
-							</span>
+							<span class="material-icons-outlined scielo-icon-go-top" aria-hidden="true"></span>
 						</a>
 						<a href="javascript:;" class="scielo__floatingMenuItem fm-button-child item-download d-none d-xl-inline-block" data-bs-toggle="tooltip" title="PDFs" data-bs-target="#ModalDownloads" tabindex="0">
-							<span class="material-icons-outlined">
-								file_download
-							</span>
+							<span class="material-icons-outlined scielo-icon-file-download" aria-hidden="true"></span>
 						</a>
 						<a href="javascript:;" class="scielo__floatingMenuItem fm-button-child item-metrics d-none d-xl-inline-block" data-bs-toggle="tooltip" title="Métricas" target="_blank" data-bs-target="#metric_modal_id" tabindex="0">
-							<span class="material-icons-outlined">
-								show_chart
-							</span>
+							<span class="material-icons-outlined scielo-icon-show-chart" aria-hidden="true"></span>
 						</a>
 						<ul class="scielo__floatingMenuJs3 fm-slidein" data-fm-toogle="hover">
 							<li class="fm-wrap">
-								<a href="javascript:;" class="fm-button-main" data-bs-toggle="tooltip" title="Abrir menu" tabindex="0"><span class="material-icons-outlined material-icons-outlined-menu-default">more_horiz</span></a>
-								<a href="javascript:;" class="fm-button-close" data-bs-toggle="tooltip" title="Fechar menu" tabindex="0"><span class="material-icons-outlined material-icons-outlined-menu-close">close</span></a>
-								
+								<a href="javascript:;" class="fm-button-main" data-bs-toggle="tooltip" title="Abrir menu" tabindex="0"><span class="material-icons-outlined material-icons-outlined-menu-default scielo-icon-more-horiz" aria-hidden="true"></span></a>
+								<a href="javascript:;" class="fm-button-close" data-bs-toggle="tooltip" title="Fechar menu" tabindex="0"><span class="material-icons-outlined material-icons-outlined-menu-close scielo-icon-close" aria-hidden="true"></span></a>
+
 
 								<!-- exibe em tudo menos mobile-->
 								<ul class="fm-list-desktop d-none d-xl-block">
 									<li>
 										<a class="fm-button-child" id="lnkFigsTables" data-bs-toggle="tooltip" title="Figuras e tabelas" data-bs-target="#ModalTablesFigures" tabindex="0">
-											<span class="material-icons-outlined">
-												image
-											</span>
+											<span class="material-icons-outlined scielo-icon-image" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
 										<a class="fm-button-child" id="lnkVersTranslations" data-bs-toggle="tooltip" title="Versões e traduções" data-bs-target="#ModalVersionsTranslations" tabindex="0">
-											<span class="material-icons-outlined">
-												translate
-											</span>
+											<span class="material-icons-outlined scielo-icon-translate" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
 										<a class="fm-button-child" id="lnkHowToCite" data-bs-toggle="tooltip" title="Como citar este artigo" data-bs-target="#ModalHowcite" tabindex="0">
-											<span class="material-icons-outlined">
-												link
-											</span>
+											<span class="material-icons-outlined scielo-icon-link" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li>
 										<a class="fm-button-child" id="lnkArticles" data-bs-toggle="tooltip" title="Artigos relacionados" data-bs-target="#ModalRelatedArticles" tabindex="0">
-											<span class="material-icons-outlined">
-												article
-											</span>
+											<span class="material-icons-outlined scielo-icon-article" aria-hidden="true"></span>
 										</a>
 									</li>
 								</ul>
-                            
+
 
 
 								<!-- exibe apenas no mobile-->
 								<ul class="fm-list-mobile d-block d-xl-none">
 									<li class="">
-										<a class="fm-button-child item-goto" data-mobile-tooltip="Ir para o topo" href="#top">
-											<span class="material-icons-outlined">
-												vertical_align_top
-											</span>
+										<a class="fm-button-child item-goto" data-mobile-tooltip="Ir para o topo" href="#top" aria-label="Ir para o topo">
+											<span class="material-icons-outlined scielo-icon-go-top" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="">
-										<a href="javascript:;" class="fm-button-child item-download" data-mobile-tooltip="PDFs" data-bs-toggle="modal" data-bs-target="#ModalDownloads">
-											<span class="material-icons-outlined">
-												file_download
-											</span>
+										<a href="javascript:;" class="fm-button-child item-download" data-mobile-tooltip="PDFs" data-bs-toggle="modal" data-bs-target="#ModalDownloads" aria-label="PDFs">
+											<span class="material-icons-outlined scielo-icon-file-download" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="">
-										<a href="javascript:;" class="fm-button-child item-metrics" data-mobile-tooltip="Métricas" data-bs-toggle="modal" data-bs-target="#metric_modal_id">
-											<span class="material-icons-outlined">
-												show_chart
-											</span>
+										<a href="javascript:;" class="fm-button-child item-metrics" data-mobile-tooltip="Métricas" data-bs-toggle="modal" data-bs-target="#metric_modal_id" aria-label="Métricas">
+											<span class="material-icons-outlined scielo-icon-show-chart" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="">
-										<a class="fm-button-child" data-mobile-tooltip="Figuras e tabelas" data-bs-toggle="modal" data-bs-target="#ModalTablesFigures">
-											<span class="material-icons-outlined">
-												image
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Figuras e tabelas" data-bs-toggle="modal" data-bs-target="#ModalTablesFigures" aria-label="Figuras e tabelas">
+											<span class="material-icons-outlined scielo-icon-image" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="">
-										<a class="fm-button-child" data-mobile-tooltip="Versões e traduções" data-bs-toggle="modal" data-bs-target="#ModalVersionsTranslations">
-											<span class="material-icons-outlined">
-												translate
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Versões e traduções" data-bs-toggle="modal" data-bs-target="#ModalVersionsTranslations" aria-label="Versões e traduções">
+											<span class="material-icons-outlined scielo-icon-translate" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="">
-										<a class="fm-button-child" data-mobile-tooltip="Como citar este artigo" data-bs-toggle="modal" data-bs-target="#ModalHowcite">
-											<span class="material-icons-outlined">
-												link
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Como citar este artigo" data-bs-toggle="modal" data-bs-target="#ModalHowcite" aria-label="Como citar este artigo">
+											<span class="material-icons-outlined scielo-icon-link" aria-hidden="true"></span>
 										</a>
 									</li>
 									<li class="">
-										<a class="fm-button-child" data-mobile-tooltip="Artigos relacionados" data-bs-toggle="modal" data-bs-target="#ModalRelatedArticles">
-											<span class="material-icons-outlined">
-												article
-											</span>
+										<a class="fm-button-child" data-mobile-tooltip="Artigos relacionados" data-bs-toggle="modal" data-bs-target="#ModalRelatedArticles" aria-label="Artigos relacionados">
+											<span class="material-icons-outlined scielo-icon-article" aria-hidden="true"></span>
 										</a>
 									</li>
 								</ul>
@@ -124,13 +98,13 @@
 						</ul>
 					</div>
 
-                    
+
 				</div>
 			</div>
 		</div>
 
 
-        <!-- MOdal Figuras e tabelas -->        
+        <!-- MOdal Figuras e tabelas -->
         <div class="modal fade" tabindex="-1" id="ModalTablesFigures">
             <div class="modal-dialog">
                     <div class="modal-content">
@@ -148,7 +122,7 @@
             </div>
         </div>
 
-        <!-- MOdal Versões e traduções -->        
+        <!-- MOdal Versões e traduções -->
         <div class="modal fade" tabindex="-1" id="ModalVersionsTranslations">
             <div class="modal-dialog">
                     <div class="modal-content">
@@ -166,7 +140,7 @@
             </div>
         </div>
 
-        <!-- MOdal How to cite -->        
+        <!-- MOdal How to cite -->
         <div class="modal fade" tabindex="-1" id="ModalHowcite">
             <div class="modal-dialog">
                     <div class="modal-content">
@@ -184,7 +158,7 @@
             </div>
         </div>
 
-        <!-- MOdal Articles -->        
+        <!-- MOdal Articles -->
         <div class="modal fade" tabindex="-1" id="ModalRelatedArticles">
             <div class="modal-dialog">
                     <div class="modal-content">
@@ -202,7 +176,7 @@
             </div>
         </div>
 
-        <!-- MOdal ModalDownloads -->        
+        <!-- MOdal ModalDownloads -->
         <div class="modal fade" tabindex="-1" id="ModalDownloads">
             <div class="modal-dialog">
                     <div class="modal-content">
@@ -220,7 +194,7 @@
             </div>
         </div>
 
-        <!-- MOdal metric_modal_id -->        
+        <!-- MOdal metric_modal_id -->
         <div class="modal fade" tabindex="-1" id="metric_modal_id">
             <div class="modal-dialog">
                     <div class="modal-content">
@@ -237,11 +211,11 @@
                 </div>
             </div>
         </div>
-		
-		
+
+
 		<script>
-        
-        
+
+
             document.addEventListener("DOMContentLoaded", function() {
 
                 // Inicializar todos os tooltips
@@ -447,11 +421,11 @@ init();
 
 
 
-           
-        </script>
-        
 
-        <script src="../../dist/js/bootstrap.bundle.min.js"></script> 
-	
+        </script>
+
+
+        <script src="../../dist/js/bootstrap.bundle.min.js"></script>
+
 	</body>
 </html>

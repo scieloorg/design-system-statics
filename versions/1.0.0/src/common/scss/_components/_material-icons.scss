@@ -1,0 +1,78 @@
+// Material Icons keep the font variant, size and layout of their host element.
+$__material-icon-glyphs: (
+    "accessibility-new": "accessibility_new",
+    "account-circle": "account_circle",
+    "arrow-drop-down": "arrow_drop_down",
+    "arrow-forward": "arrow_forward",
+    "arrow-forward-ios": "arrow_forward_ios",
+    "article": "article",
+    "book": "book",
+    "check": "check",
+    "check-circle": "check_circle",
+    "chevron-left": "chevron_left",
+    "chevron-right": "chevron_right",
+    "clear": "clear",
+    "close": "close",
+    "content-copy": "content_copy",
+    "dark-mode": "dark_mode",
+    "delete": "delete",
+    "download": "download",
+    "email": "email",
+    "error": "error",
+    "expand-more": "expand_more",
+    "fiber-manual-record": "fiber_manual_record",
+    "file-download": "file_download",
+    "first-page": "first_page",
+    "functions": "functions",
+    "help-outline": "help_outline",
+    "home": "home",
+    "image": "image",
+    "info": "info",
+    "keyboard-arrow-down": "keyboard_arrow_down",
+    "keyboard-arrow-left": "keyboard_arrow_left",
+    "keyboard-arrow-right": "keyboard_arrow_right",
+    "keyboard-arrow-up": "keyboard_arrow_up",
+    "language": "language",
+    "last-page": "last_page",
+    "launch": "launch",
+    "library-books": "library_books",
+    "link": "link",
+    "location-on": "location_on",
+    "markunread": "markunread",
+    "menu": "menu",
+    "menu-open": "menu_open",
+    "more-horiz": "more_horiz",
+    "navigate-before": "navigate_before",
+    "navigate-next": "navigate_next",
+    "open-in-new": "open_in_new",
+    "people": "people",
+    "playlist-add": "playlist_add",
+    "print": "print",
+    "refresh": "refresh",
+    "report-problem": "report_problem",
+    "rss-feed": "rss_feed",
+    "search": "search",
+    "share": "share",
+    "show-chart": "show_chart",
+    "straighten": "straighten",
+    "table-chart": "table_chart",
+    "translate": "translate",
+    "go-top": "vertical_align_top",
+    "warning": "warning",
+    "zoom-in": "zoom_in",
+);
+
+@each $name, $glyph in $__material-icon-glyphs {
+    .scielo-icon-#{$name}::before {
+        content: $glyph;
+    }
+}
+
+// These status icons are decorative; keep their visible text labels.
+.scielo-icon-status-active {
+    color: #1e7c32;
+}
+
+.scielo-icon-status-inactive {
+    color: #c63800;
+}
