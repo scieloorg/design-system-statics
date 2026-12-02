@@ -71,6 +71,12 @@ $__bg__white--2: #414141;
     a{
         text-decoration: none;
         font-weight: bold;
+
+        &.text-primary {
+            @include __on-theme--dark {
+                color: $__interaction--dark !important;
+            }
+        }
     }
 
    
